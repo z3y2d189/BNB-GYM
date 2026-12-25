@@ -3,15 +3,16 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+    base: '/BNB-GYM/',
   plugins: [react()],
   server: {
     proxy: {
       '/api': {
-        target: 'http://bnb_gym_api.test',
+        target: 'http://127.0.0.1:8000',
         changeOrigin: true,
       },
       '/storage': {
-        target: 'http://bnb_gym_api.test',
+        target: 'http://127.0.0.1:8000',
         changeOrigin: true,
       },
     },
