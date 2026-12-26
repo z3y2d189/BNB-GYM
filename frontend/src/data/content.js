@@ -25,7 +25,8 @@ export const copy = {
     ctaTitle: 'READY TO GET STARTED?', ctaText: 'Your next chapter starts with one session.',
     contact: 'Contact the Gym', footer: 'Train smart. Stay consistent. Get stronger.',
     address: 'BNB GYM, Kafr El-Zayat, Gharbia', hours: 'Winter: 3 PM – 1 AM · Summer: 4 PM – 2 AM', phone: '01210021752',
-    copyright: '© 2026 BNB GYM. All rights reserved.',
+    copyright: '© 2026 Zeyad Emad — All rights reserved.',
+    facebook: 'Facebook',
     auth: {
       kicker: 'YOUR BNB GYM ACCOUNT', back: 'Back to home',
       loginTitle: 'Welcome back', registerTitle: 'Start your journey',
@@ -207,7 +208,8 @@ export const copy = {
     ctaTitle: 'جاهز تبدأ؟', ctaText: 'خطوتك الجديدة بتبدأ بتمرينة واحدة.',
     contact: 'تواصل مع الجيم', footer: 'اتمرّن بذكاء. استمر. خليك أقوى.',
     address: 'BNB GYM، كفر الزيات، الغربية', hours: 'الشتاء: من 3 العصر لـ 1 بليل · الصيف: من 4 العصر لـ 2 بليل', phone: '01210021752',
-    copyright: '© 2026 BNB GYM. جميع الحقوق محفوظة.',
+    copyright: '© 2026 Zeyad Emad — جميع الحقوق محفوظة.',
+    facebook: 'فيسبوك',
     auth: {
       kicker: 'عضويتك في BNB GYM', back: 'العودة للرئيسية',
       loginTitle: 'أهلاً بعودتك', registerTitle: 'ابدأ رحلتك',
