@@ -76,6 +76,8 @@ h2 { font-size:clamp(32px,4vw,55px); letter-spacing:-.04em; line-height:1.1; mar
 .contact-details { display:flex; flex-wrap:wrap; gap:22px; padding-top:22px; color:var(--muted); font-size:11px; }
 .footer { padding:30px 6vw; border-top:1px solid var(--line); display:flex; align-items:center; justify-content:space-between; gap:20px; color:var(--muted); font-size:10px; }
 .footer p { margin:0; }
+.footer-legal a { white-space:nowrap; text-decoration:none; border-bottom:1px solid transparent; transition:color .15s ease, border-color .15s ease; }
+.footer-legal a:hover, .footer-legal a:focus-visible { color:var(--accent-ink); border-bottom-color:currentColor; }
 html[dir="rtl"] .hero h1 { letter-spacing:0; line-height:1.25; }
 html[dir="rtl"] .eyebrow,.site[dir="rtl"] .section-kicker { letter-spacing:0; }
 html[dir="rtl"] .hero-side-label { right:auto; left:18px; }
